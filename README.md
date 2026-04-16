@@ -64,17 +64,6 @@ struct MyView: View {
 
 ## Integration
 
-### Keep using as a local package (recommended for development)
-
-Add it as a **local** Swift Package in Xcode:
-
-- `Packages/PDFViewerKit`
-- Product to link: `PDFViewerKit`
-
-### Also publish to a remote repo (optional)
-
-You can publish this same package to a Git repo (for sharing), while still keeping your app wired to the local package for day-to-day work.
-
 ## Notes / constraints
 
 - Best results when `PDFDocument.documentURL` is available (enables CoreGraphics rendering path).
